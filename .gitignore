@@ -1,0 +1,17 @@
+# Berkas lokal / perkakas sementara — tidak ikut repo
+_dump*.py
+_*.py
+_*.txt
+check*.php
+cek.php
+scan*.php
+index_folded.php
+server.log
+screenshot-halaman-awal.png
+
+# OS / editor
+Thumbs.db
+desktop.ini
+.DS_Store
+.idea/
+.vscode/
